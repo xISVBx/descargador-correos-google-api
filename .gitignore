@@ -1,0 +1,7 @@
+*.json
+*token*.pickle
+descargas/
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
